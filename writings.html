@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en" data-theme="light">
 	<head>
 		<title>Writings - Abhishek Aryan</title>
 		<meta charset="utf-8" />
@@ -18,10 +18,17 @@
 						<li><a href="projects.html">Projects</a></li>
 						<li><a href="writings.html" class="active">Writings</a></li>
 						<li><a href="resume.html">Resume</a></li>
+						<li><a href="contact.html">Contact</a></li>
 					</ul>
 				</nav>
 				<nav class="main">
 					<ul>
+						<li>
+							<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+								<i class="fas fa-adjust"></i>
+								<span id="theme-label">Dark</span>
+							</button>
+						</li>
 						<li>
 							<a href="#menu" id="menu-toggle" aria-label="Menu"><i class="fas fa-bars"></i></a>
 						</li>
@@ -55,6 +62,12 @@
 							<a href="resume.html">
 								<h3>Resume</h3>
 								<p>Experience and education</p>
+							</a>
+						</li>
+						<li>
+							<a href="contact.html">
+								<h3>Contact</h3>
+								<p>Get in touch</p>
 							</a>
 						</li>
 					</ul>
@@ -104,10 +117,9 @@
 						<!-- Footer -->
 							<section id="footer">
 								<ul class="icons">
-									<li><a href="#" class="fab fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
-									<li><a href="#" class="fab fa-linkedin-in" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
-									<li><a href="#" class="fab fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="fas fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+									<li><a href="https://github.com/ghitler-14" class="fab fa-github" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+									<li><a href="http://www.linkedin.com/in/abhishekaryan1" class="fab fa-linkedin-in" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+									<li><a href="mailto:abhishekaryan2020@iitkalumni.org" class="fas fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
 								</ul>
 								<p class="copyright">&copy; Abhishek Aryan. Design inspired by <a href="https://html5up.net">HTML5 UP</a>.</p>
 							</section>
@@ -133,6 +145,28 @@
 						document.body.classList.remove('is-menu-visible');
 					}
 				});
+
+				var root = document.documentElement;
+				var themeToggle = document.getElementById('theme-toggle');
+				var themeLabel = document.getElementById('theme-label');
+
+				function applyTheme(theme) {
+					root.setAttribute('data-theme', theme);
+					if (themeLabel) themeLabel.textContent = theme === 'dark' ? 'Light' : 'Dark';
+				}
+
+				var savedTheme = localStorage.getItem('resume-theme');
+				if (savedTheme === 'light' || savedTheme === 'dark') {
+					applyTheme(savedTheme);
+				}
+
+				if (themeToggle) {
+					themeToggle.addEventListener('click', function () {
+						var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+						applyTheme(next);
+						localStorage.setItem('resume-theme', next);
+					});
+				}
 			})();
 		</script>
 

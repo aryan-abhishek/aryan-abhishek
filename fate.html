@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en" data-theme="light">
 	<head>
 		<title>FATE</title>
 		<meta charset="utf-8" />
@@ -18,10 +18,17 @@
 						<li><a href="projects.html" class="active">Projects</a></li>
 						<li><a href="writings.html">Writings</a></li>
 						<li><a href="resume.html">Resume</a></li>
+						<li><a href="contact.html">Contact</a></li>
 					</ul>
 				</nav>
 				<nav class="main">
 					<ul>
+						<li>
+							<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+								<i class="fas fa-adjust"></i>
+								<span id="theme-label">Dark</span>
+							</button>
+						</li>
 						<li>
 							<a href="#menu" id="menu-toggle" aria-label="Menu"><i class="fas fa-bars"></i></a>
 						</li>
@@ -55,6 +62,12 @@
 							<a href="resume.html">
 								<h3>Resume</h3>
 								<p>Experience and education</p>
+							</a>
+						</li>
+						<li>
+							<a href="contact.html">
+								<h3>Contact</h3>
+								<p>Get in touch</p>
 							</a>
 						</li>
 					</ul>
@@ -111,7 +124,7 @@
 									</div>
 
 									<p>
-										So here’s how <strong>IndEquity Research</strong> actually works. At its core, it’s a fundamental equity research assistant I built for Indian listed companies (NSE/BSE). It pairs reading Annual Reports with standardized financial modeling, and then cross-checks everything to see if a company’s story actually matches its numbers.
+										So here’s how <strong>FATE - IndEquity Research</strong> actually works. At its core, it’s a fundamental equity research assistant I built for Indian listed companies (NSE/BSE). It pairs reading Annual Reports with standardized financial modeling, and then cross-checks everything to see if a company’s story actually matches its numbers.
 									</p>
 
 									<h4>1. Starting &amp; Managing Research</h4>
@@ -220,6 +233,28 @@
 						document.body.classList.remove('is-menu-visible');
 					}
 				});
+
+				var root = document.documentElement;
+				var themeToggle = document.getElementById('theme-toggle');
+				var themeLabel = document.getElementById('theme-label');
+
+				function applyTheme(theme) {
+					root.setAttribute('data-theme', theme);
+					if (themeLabel) themeLabel.textContent = theme === 'dark' ? 'Light' : 'Dark';
+				}
+
+				var savedTheme = localStorage.getItem('resume-theme');
+				if (savedTheme === 'light' || savedTheme === 'dark') {
+					applyTheme(savedTheme);
+				}
+
+				if (themeToggle) {
+					themeToggle.addEventListener('click', function () {
+						var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+						applyTheme(next);
+						localStorage.setItem('resume-theme', next);
+					});
+				}
 			})();
 		</script>
 
