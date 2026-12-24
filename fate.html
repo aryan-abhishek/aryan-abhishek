@@ -1,0 +1,227 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>FATE</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+		<link rel="stylesheet" href="assets/css/projects.css" />
+	</head>
+	<body>
+
+		<!-- Fixed Header -->
+			<header id="header">
+				<h1><a href="index.html">Abhishek Aryan</a></h1>
+				<nav class="links">
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="projects.html" class="active">Projects</a></li>
+						<li><a href="writings.html">Writings</a></li>
+						<li><a href="resume.html">Resume</a></li>
+					</ul>
+				</nav>
+				<nav class="main">
+					<ul>
+						<li>
+							<a href="#menu" id="menu-toggle" aria-label="Menu"><i class="fas fa-bars"></i></a>
+						</li>
+					</ul>
+				</nav>
+			</header>
+
+		<!-- Mobile Menu Drawer -->
+			<section id="menu">
+				<section>
+					<ul class="links">
+						<li>
+							<a href="index.html">
+								<h3>Home</h3>
+								<p>Return to homepage</p>
+							</a>
+						</li>
+						<li>
+							<a href="projects.html">
+								<h3>Projects</h3>
+								<p>Selected engineering work</p>
+							</a>
+						</li>
+						<li>
+							<a href="writings.html">
+								<h3>Writings</h3>
+								<p>Articles and notes</p>
+							</a>
+						</li>
+						<li>
+							<a href="resume.html">
+								<h3>Resume</h3>
+								<p>Experience and education</p>
+							</a>
+						</li>
+					</ul>
+				</section>
+			</section>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Project Detail: FATE -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>FATE</h2>
+										<p>Fundamental Analysis Tool for Equities</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2026-01-01">2026</time>
+										<a href="index.html" class="author">
+											<span class="name">Abhishek Aryan</span>
+											<span class="avatar-badge"><i class="fas fa-user"></i></span>
+										</a>
+									</div>
+								</header>
+
+								<span class="image featured image--screenshot"><img src="images/projects/fate/FATEHomePage.JPG" alt="FATE Home Page" /></span>
+
+								<section class="project-section">
+									<h3>The Why, What and How</h3>
+									<p>
+										When I kicked off this side project, I didn’t want to just jump straight into building an app - I wanted to actually do the legwork and make sure I was solving a real problem. I started by zooming out to look at the Indian retail investing market. On the surface, the numbers are wild: India crossed 13 crore unique NSE investors, reaching nearly every pin code in the country, with younger folks and Tier-2/3 towns driving the boom. But digging a little deeper, I spotted a massive contradiction. Almost 80% of Indian households call themselves conservative investors, yet in reality, retail money has been piling into leveraged small-caps, 87.7% of individual F&amp;O traders are still losing money, and SEBI had to flag 20,000 scammy social media posts. People wanted to be safe, but their actual behavior was anything but.
+									</p>
+									<p>
+										That led me to the next step: framing the actual problem. I wanted to know why retail investors were making such risky moves. Looking at SEBI, CFA, and FINRA surveys, the pattern was obvious - people are leaning heavily on finfluencers (62%) and word-of-mouth (59%) instead of doing their own research, and gut-level shortcuts still beat financial literacy. So I asked myself: why do people ignore fundamental analysis even when they know it exists? Turning to behavioral finance research gave me the "aha" moment. It isn’t a knowledge problem; it’s a friction and psychology problem. Studies show financial literacy barely moves the needle on actual behavior (explaining just 0.1% of it), dense corporate filings actively scare retail investors away, and dealing with raw financial numbers causes real psychological discomfort. Even when earnings data is handed to them for free, people still ignore it and just chase recent stock prices.
+									</p>
+									<p>
+										Once I nailed down the root cause, I moved on to framing a solution. My hypothesis was simple: if I build an app that automatically pulls data from annual reports, filings, and news, crunches the financials, and uses AI to explain what it all means in plain English, it should strip away that mental friction and help investors make high-conviction decisions.
+									</p>
+									<p>
+										Finally, I put my hypothesis to the test by looking for validation. I checked recent studies on how retail investors actually use AI, and the results backed the idea up on two fronts. First, on the AI side, investors are already using GenAI to make sense of complex info - and it works. AI earnings summaries helped traders tune out social media noise and make smarter trades, boosted engagement on earnings calls by 46%, and showed that what people really want isn't just a summary, it's interpretation (connecting the dots on why something happened). Second, on the conviction side, behavioral theory showed that raw ratios don't convince people to invest - a clear story about how the business works does. Simply stripping out jargon with plain-English AI summaries boosted willingness to invest by 10%.
+									</p>
+									<p>
+										By the end of the exercise, I had gone from a broad curiosity about Indian retail investors to a clear, research-backed conviction: people don't need another finance course or a wall of raw data - they need a frictionless way to actually understand the story behind the numbers.
+									</p>
+								</section>
+
+								<section class="project-section">
+									<h3>Demo</h3>
+									<div class="video-embed">
+										<iframe src="https://www.youtube.com/embed/hOcBkY7puEM" title="FATE Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+									</div>
+
+									<p>
+										So here’s how <strong>IndEquity Research</strong> actually works. At its core, it’s a fundamental equity research assistant I built for Indian listed companies (NSE/BSE). It pairs reading Annual Reports with standardized financial modeling, and then cross-checks everything to see if a company’s story actually matches its numbers.
+									</p>
+
+									<h4>1. Starting &amp; Managing Research</h4>
+									<ul>
+										<li>
+											<strong>Kick off an analysis:</strong> Just type in a company name or ticker and pick the fiscal year. You can upload the Annual Report PDF yourself or let the app try to fetch it. There’s also an optional toggle for external competitive and macro research—it’s off by default, and if you switch it on, you can either feed in your own text notes or let it pull from trusted public financial and regulatory sources.
+										</li>
+										<li>
+											<strong>Your research library:</strong> Every analysis you run gets saved right on the home page. From there, you can reopen old reports, refresh the latest market prices, export them (as Markdown or Print/PDF), or delete runs you don’t need anymore.
+										</li>
+									</ul>
+
+									<h4>2. How the Automated Workflow Runs</h4>
+									<ul>
+										<li>
+											<strong>Prepping the data:</strong> Behind the scenes, the app pulls multi-year financial statements—all standardized to INR Crores and Indian April–March fiscal years. At the same time, it scans the Annual Report to extract the core business, risk, strategy, and segment sections while skipping all the boilerplate filler pages.
+										</li>
+										<li>
+											<strong>Smart sector routing:</strong> Financial companies don't work like regular businesses, so the app automatically spots banks, NBFCs, and insurers and routes them to financial-sector metrics instead of forcing industrial metrics (like inventory turnover or traditional free cash flow) where they just don't make sense.
+										</li>
+									</ul>
+
+									<h4>3. The Three Workspace Views</h4>
+									<ul>
+										<li>
+											<strong>Investment Thesis (The Cross-Check Summary):</strong> This gives you a plain-English breakdown of where management’s qualitative story and the actual financial numbers line up—and where they diverge. It’s backed by a 6-point audit scoreboard (<code>Aligned</code>, <code>Caution</code>, or <code>Red Flag</code>) across moat/margins, expansion plans/debt, customer power/receivables, technology/efficiency, growth, and earnings quality.
+										</li>
+										<li>
+											<strong>Qualitative Analysis:</strong>
+											<ol>
+												<li>
+													<strong>Annual Report Deep Dive:</strong> Answers 10 core business questions (business model, number of product/service lines, customers, expansion plans, risks, segment revenue split with charts, value creation, opportunities, technology, and competitive advantages). Every point comes with clickable citations that take you straight to the exact source page, plus explicit "Not disclosed" flags whenever a company leaves details out.
+												</li>
+												<li>
+													<strong>Strategy &amp; Culture Frameworks:</strong> Organizes Strategy Diamond, McKinsey 7S, and VRIO competitive-advantage assessments strictly from what the Annual Report actually discloses, explicitly calling out any gaps.
+												</li>
+												<li>
+													<strong>External, Competitive &amp; Macro (Optional):</strong> Covers the closest Indian peers, material news, promoter background, sector trends, Porter’s Five Forces, and economic conditions in the company's top revenue countries.
+												</li>
+											</ol>
+										</li>
+										<li>
+											<strong>Quantitative Analysis:</strong>
+											<ol>
+												<li>
+													<strong>Basic Quantitative (3-Year):</strong> Tracks Free Cash Flow vs. Net Profit, Revenue/Profit/Gross Margin trends, DuPont ROE drivers, Balance Sheet and receivables-vs-sales divergence checks, and the Cash Conversion Cycle.
+												</li>
+												<li>
+													<strong>Ratio &amp; Peer Analysis:</strong> Stacks the company’s valuation multiples against listed Indian peers and tracks 14 historical profitability, solvency, and efficiency ratios.
+												</li>
+												<li>
+													<strong>Valuation &amp; Simulator:</strong> Estimates intrinsic fair value using a 10-year cash flow model (for eligible non-financial companies), complete with interactive assumption sliders and a sensitivity table. Alongside that, it gives you growth-adjusted (<code>PEG</code>), peer-multiple, historical-band, and financial-sector (<code>Justified P/B</code>) valuations.
+												</li>
+											</ol>
+										</li>
+										<li>
+											On top of all that, <strong>every quantitative chart and table includes a plain-English explainer</strong> detailing what the computed numbers actually show, what they mean for the business, and what to keep an eye on next.
+										</li>
+									</ul>
+
+									<div class="demo-gallery">
+										<figure>
+											<img src="images/projects/fate/ITCQuantitative.JPG" alt="FATE Quantitative Analysis view for ITC" />
+											<figcaption>Quantitative Analysis Workspace</figcaption>
+										</figure>
+										<figure>
+											<img src="images/projects/fate/ITCThesis.JPG" alt="FATE Investment Thesis view for ITC" />
+											<figcaption>Investment Thesis &amp; Cross-Check Summary</figcaption>
+										</figure>
+									</div>
+								</section>
+
+								<section class="project-section">
+									<h3>Try it for yourself</h3>
+									<p>
+										The project's code and the required setup instructions are provided in my github repo here: <a href="https://github.com/ghitler-14/FATE.git" target="_blank" rel="noopener noreferrer">https://github.com/ghitler-14/FATE.git</a><br />
+										Do let me know your thoughts on it
+									</p>
+								</section>
+
+								<footer>
+									<ul class="actions">
+										<li><a href="projects.html" class="button large">Back to Projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+			</div>
+
+		<script>
+			(function () {
+				var toggle = document.getElementById('menu-toggle');
+				var menu = document.getElementById('menu');
+				if (!toggle || !menu) return;
+
+				toggle.addEventListener('click', function (e) {
+					e.preventDefault();
+					e.stopPropagation();
+					document.body.classList.toggle('is-menu-visible');
+				});
+
+				document.addEventListener('click', function (e) {
+					if (document.body.classList.contains('is-menu-visible') && !menu.contains(e.target)) {
+						document.body.classList.remove('is-menu-visible');
+					}
+				});
+			})();
+		</script>
+
+	</body>
+</html>

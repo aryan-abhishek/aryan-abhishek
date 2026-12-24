@@ -202,9 +202,31 @@ a:hover {
 }
 
 .resume-summary {
-	max-width: 40rem;
+	max-width: 44rem;
 	margin: 0;
 	color: var(--color-fg);
+}
+
+.resume-contact {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 1.75rem;
+	margin-top: 1rem;
+	font-family: var(--font-mono);
+	font-size: 0.8125rem;
+	color: var(--color-fg-light);
+}
+
+.resume-contact a,
+.resume-contact span {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+}
+
+.resume-contact i {
+	font-size: 0.85em;
+	color: var(--color-fg-light);
 }
 
 /* Sticky Section Sub-Nav */
@@ -363,6 +385,30 @@ a:hover {
 	font-family: var(--font-display);
 	font-size: 0.875rem;
 	color: var(--color-fg-light);
+}
+
+.education-activities {
+	margin-top: 1rem;
+	padding-left: 1.25rem;
+	border-left: 1px solid var(--color-border);
+}
+
+.education-activities h4 {
+	font-family: var(--font-display);
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--color-fg-bold);
+	margin: 0 0 0.65rem 0;
+}
+
+.education-activities ul {
+	margin: 0;
+	padding-left: 1.25rem;
+	color: var(--color-fg);
+}
+
+.education-activities li {
+	margin-bottom: 0.35rem;
 }
 
 /* Skills Matrix */

@@ -80,15 +80,16 @@
 							<div class="mini-posts">
 
 								<!-- Project: FATE -->
-									<article class="mini-post">
+									<article class="mini-post" data-href="fate.html">
 										<header>
-											<h3><a href="#">FATE</a></h3>
+											<h3><a href="fate.html">FATE</a></h3>
+											<p class="description">Fundamental Analysis Tool for Equities</p>
 											<time class="published" datetime="2026-01-01">2026</time>
 											<a href="index.html" class="author" aria-label="Abhishek Aryan">
 												<span class="avatar-badge"><i class="fas fa-user"></i></span>
 											</a>
 										</header>
-										<a href="#" class="image"><img src="images/pic01.jpg" alt="FATE" /></a>
+										<a href="fate.html" class="image"><img src="images/projects/fate/FATEHomePage.JPG" alt="FATE" /></a>
 									</article>
 
 							</div>
@@ -129,6 +130,13 @@
 					if (document.body.classList.contains('is-menu-visible') && !menu.contains(e.target)) {
 						document.body.classList.remove('is-menu-visible');
 					}
+				});
+
+				document.querySelectorAll('.mini-post[data-href]').forEach(function (card) {
+					card.addEventListener('click', function (e) {
+						if (e.target.closest('a')) return;
+						window.location.href = card.getAttribute('data-href');
+					});
 				});
 			})();
 		</script>
